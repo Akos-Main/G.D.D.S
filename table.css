@@ -73,8 +73,8 @@
 }
 
 #save-btn:hover{
-    transform: scale(1.05);
-    transition: 0.2s;
+    transform: scale(1.1);
+    transition: 0.3s;
 }
 #save-btn:not(:hover){
     transform: scale(1);
@@ -100,8 +100,8 @@
 }
 
 #editall-btn:hover{
-    transform: scale(1.05);
-    transition: 0.2s;
+    transform: scale(1.1);
+    transition: 0.3s;
 }
 #editall-btn:not(:hover){
     transform: scale(1);
@@ -128,8 +128,8 @@
 }
 
 #doneall-btn:hover{
-    transform: scale(1.05);
-    transition: 0.2s;
+    transform: scale(1.1);
+    transition: 0.3s;
 }
 #doneall-btn:not(:hover){
     transform: scale(1);

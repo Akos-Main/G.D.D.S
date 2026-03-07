@@ -7,19 +7,23 @@ let levelName;
 let openTable;
 let levelList = [];
 export let savingData = {};
-import { SaveData, LoadData, loadedData } from "./SaveLoadSystem.js";
+import { SaveData, LoadData, loadedData, isFile } from "./SaveLoadSystem.js";
 
 window.onload = async function() {
     //localStorage.clear();
     openTable = localStorage.getItem("openTable");
-    tr
     await LoadData(openTable);
-    levelName = loadedData.name;
-    TableContainer.innerHTML = loadedData.content;
-    BtnContainer.innerHTML = `
-                    <button id="save-btn">Save</button>
-                    <button id="editall-btn">Edit all</button>
-                    <button id="doneall-btn">Done all</button>`;
+
+    if (isFile) {
+        levelName = loadedData.name;
+        TableContainer.innerHTML = loadedData.content;
+        BtnContainer.innerHTML = `
+                        <button id="save-btn">Save</button>
+                        <button id="editall-btn">Edit all</button>
+                        <button id="doneall-btn">Done all</button>`;
+    } else {
+        AddTable();
+    }
     /*
     for (let i = 0;i < levelList.length;) {
         let tableName = levelList[i].name;
@@ -44,13 +48,10 @@ document.addEventListener("click", function(event) {
 
     if (event.target.id === "save-btn") {
 
-        openTable = levelName;
-        localStorage.setItem("lastLevelName", openTable);
-
         console.log(TableContainer.innerHTML);
         
         savingData = {
-            name: levelName,
+            name: localStorage.getItem("openTable"),
             content: TableContainer.innerHTML
         }
         SaveData();

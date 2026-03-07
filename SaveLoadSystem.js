@@ -1,5 +1,6 @@
-import { savingData, AddTable } from "./table.js";
+import { savingData } from "./table.js";
 export let loadedData = {};
+export let isFile;
 
 
 export async function LoadData(name) {
@@ -11,10 +12,11 @@ export async function LoadData(name) {
         data = JSON.parse(data);
         Object.assign(loadedData, data);
 
-        console.log("Betöltött adat api.js-ben:", loadedData);
+        isFile = true;
+        console.log("Betöltött adat api.js-ben:", loadedData)   ;
     } catch (error) {
         console.log("Hiba a LoadData-ban:", error);
-        AddTable();
+        isFile = false;
         return;
     }
 }

@@ -110,8 +110,7 @@ const server = http.createServer((req, res)  => {
                 fs.readFile(filePath, "utf8", (err, data) => {
 
                     if (err) {
-                        res.writeHead(404, { "Content-Type": "application/json" });
-                        return res.end(JSON.stringify({ error: "Fájl nem található" }));
+                        //return res.end(JSON.stringify({ error: "Fájl nem található" }));
                     }
 
                     console.log("Küldöm vissza ezt:", data);

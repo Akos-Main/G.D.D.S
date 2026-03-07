@@ -1,17 +1,18 @@
 body{
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
 }
 
 
 
 #tablecard-container{
     position: absolute;
-    left: 200px;
-    right: 200px;
+    left: 350px;
+    right: 350px;
     background-color: rgb(133, 148, 159);
     display: flex;
     bottom: 0%;
-    top: 250px;
+    top: 400px;
     gap: 20px;
     flex-direction: column;
     flex-wrap: wrap;
@@ -25,13 +26,24 @@ body{
 
 .table-card{
     background-color: white;
-    margin: 20px;
+    margin: 30px;
     padding-left: 25px;
     padding-right: 25px;
     padding-bottom: 45px;
     padding-top: 45px;
     border-radius: 30px;
     font-size: 2.2rem;
+    box-shadow: 2px 2px 15px;
+}
+.table-card:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+    box-shadow: 2px 2px 40px;
+}
+.table-card:not(:hover){
+    transform: scale(1);
+    transition: 0.5s;
+    box-shadow: 2px 2px 20px;
 }
 
 .edit-btn{
@@ -49,8 +61,8 @@ body{
     margin-right: 20px;
 }
 .edit-btn:hover{
-    transform: scale(1.05);
-    transition: 0.2s;
+    transform: scale(1.1);
+    transition: 0.3s;
 }
 .edit-btn:not(:hover){
     transform: scale(1);
@@ -71,8 +83,8 @@ body{
     float: right;
 }
 .delete-btn:hover{
-    transform: scale(1.05);
-    transition: 0.2s;
+    transform: scale(1.1);
+    transition: 0.3s;
 }
 .delete-btn:not(:hover){
     transform: scale(1);
