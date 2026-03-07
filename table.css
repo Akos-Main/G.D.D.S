@@ -154,7 +154,7 @@ body{
 
 .edit-btn{
     font-size: 1.2rem;
-    margin: 3px;
+    margin: 8px;
     padding: 7px;
     border-radius: 10px;
     width: fit-content;
@@ -176,7 +176,7 @@ body{
 
 .done-btn{
     font-size: 1.2rem;
-    margin: 3px;
+    margin: 8px;
     padding: 7px;
     border-radius: 10px;
     width: fit-content;
@@ -199,7 +199,7 @@ body{
 
 .delete-btn{
     font-size: 1.2rem;
-    margin: 3px;
+    margin: 8px;
     padding: 7px;
     border-radius: 10px;
     width: fit-content;
