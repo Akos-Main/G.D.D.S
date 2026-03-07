@@ -8,7 +8,7 @@ const path = require('path');
 
 
 
-const server = http.createServer((req, res)  => {
+const server = http.createServer((req, res) => {
     const myUrl = new URL(req.url, `http://${req.headers.host}`);
     switch (myUrl.pathname) {
         case "/":
@@ -104,7 +104,7 @@ const server = http.createServer((req, res)  => {
         case "/load":
             if (req.method === "GET") {
                 const fileName = myUrl.searchParams.get("name");
-                
+
                 const filePath = path.join(__dirname, "SaveFiles", fileName + ".json");
 
                 fs.readFile(filePath, "utf8", (err, data) => {
@@ -121,7 +121,17 @@ const server = http.createServer((req, res)  => {
                 });
 
             }
+            break;
+        case "/giveallfilesname":
+            if (req.method === "GET") {
 
+                fs.readdir("./SaveFiles", (err, datas) => {
+                    if (err) throw err;
+
+                    let fileNames = datas; // itt van az összes fájlnév
+                });
+
+            }
             break;
 
     }
