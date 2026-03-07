@@ -1,8 +1,15 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(0, 0, 0);
+    font-variant: small-caps;
+}
+
+
+
+
 #title-text{
     font-size: 1.4vw;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     letter-spacing: 0.09vw;
-    text-decoration-line: underline;
     color: rgb(70, 70, 70);
 }
 
@@ -19,7 +26,6 @@
     border-radius: 0.3vw;
     font-size: 0.8vw;
     width: fit-content;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     padding: 0.1vw;
 }
 
@@ -27,7 +33,6 @@
     border: 3px solid gray;
     border-radius: 5px;
     font-size: 1.5rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     width: fit-content;
     height: auto;
     padding: 2px;
@@ -40,12 +45,12 @@
 #data-table, #table-title{
     font-size: 10px;
     border: 2px solid black;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 #data-table{
     margin-top: 10px;
     border-collapse: collapse;
+    font-variant: small-caps;
 }
 
 #table-title{
@@ -57,7 +62,6 @@
 #save-btn{
     border-radius: 10px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     width: fit-content;
     height: auto;
     padding-top: 5px;
@@ -70,6 +74,7 @@
     margin-right: 15px;
     margin-bottom: 15px;
     float: left;
+    font-variant: small-caps;
 }
 
 #save-btn:hover{
@@ -84,7 +89,6 @@
 #editall-btn{
     border-radius: 10px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     width: fit-content;
     height: auto;
     padding-top: 5px;
@@ -97,6 +101,7 @@
     margin-right: 15px;
     margin-bottom: 15px;
     float: left;
+    font-variant: small-caps;
 }
 
 #editall-btn:hover{
@@ -111,7 +116,6 @@
 #doneall-btn{
     border-radius: 10px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     width: fit-content;
     height: auto;
     padding-top: 5px;
@@ -125,6 +129,7 @@
     margin-bottom: 15px;
     float: left;
     visibility: hidden;
+    font-variant: small-caps;
 }
 
 #doneall-btn:hover{
@@ -148,47 +153,81 @@
 
 
 .edit-btn{
-    border-radius: 2px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    border: none;
     margin: 3px;
-    background-color: rgb(176, 176, 176);
-    padding: 8px;
+    padding: 7px;
+    border-radius: 10px;
+    width: fit-content;
+    height: auto;
+    padding-right: 10px;
+    padding-left: 10px;
+    box-shadow: 1px 1px 8px;
+    border: none;
+    font-variant: small-caps;
+}
+.edit-btn:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.edit-btn:not(:hover){
+    transform: scale(1);
+    transition: 0.3s;
 }
 
 .done-btn{
-    border-radius: 2px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    border: none;
     margin: 3px;
-    background-color: rgb(176, 176, 176);
-    padding: 8px;
+    padding: 7px;
+    border-radius: 10px;
+    width: fit-content;
+    height: auto;
+    padding-right: 10px;
+    padding-left: 10px;
+    box-shadow: 1px 1px 8px;
+    border: none;
     visibility: hidden;
+    font-variant: small-caps;
+}
+.done-btn:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.done-btn:not(:hover){
+    transform: scale(1);
+    transition: 0.3s;
 }
 
 .delete-btn{
-    border-radius: 2px;
     font-size: 1.2rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    border: none;
     margin: 3px;
-    background-color: rgb(176, 176, 176);
-    padding: 8px;
+    padding: 7px;
+    border-radius: 10px;
+    width: fit-content;
+    height: auto;
+    padding-right: 10px;
+    padding-left: 10px;
+    box-shadow: 1px 1px 8px;
+    border: none;
+    font-variant: small-caps;
+}
+.delete-btn:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.delete-btn:not(:hover){
+    transform: scale(1);
+    transition: 0.3s;
 }
 
 .ifield{
     border: none;
     font-size: 1.7rem;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     
 }
 
 .row-title, .dfield{
     font-size: 1.7rem;
     border: 2px solid black;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 .row-title{
