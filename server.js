@@ -1,8 +1,10 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const opn = require('opn');
+const PORT = 8080;
 
-
+let allFileNames = "";
 
 
 
@@ -122,18 +124,40 @@ const server = http.createServer((req, res) => {
 
             }
             break;
-        case "/giveallfilesname":
+        case "/giveallfilenames":
             if (req.method === "GET") {
 
                 fs.readdir("./SaveFiles", (err, datas) => {
-                    if (err) throw err;
+                    if (err) throw Error("Szerver hiba");
 
-                    let fileNames = datas; // itt van az összes fájlnév
+                    allFileNames = datas;
+
+                    console.log(allFileNames);
+
+                    res.end(JSON.stringify(allFileNames));
                 });
 
             }
             break;
+        case "/delete":
+            if (req.method === "DELETE") {
+                const fileName = myUrl.searchParams.get("name");
 
+                const filePath = path.join(__dirname, "SaveFiles", fileName + ".json");
+
+                fs.unlink(filePath, (err) => {
+
+                    if (err) {
+                        console.log("Hiba a törlésben");
+                        return res.end(JSON.stringify({ error: "Fájl nem található" }));
+                    }
+
+                    res.end();
+                    console.log(fileName + "törölve");
+                });
+
+            }
+            break;
     }
 });
 
@@ -153,5 +177,6 @@ server.listen(8080, (error) => {
         console.log("valami hiba van");
     } else {
         console.log("a szerver fut");
+        opn(`http://localhost:${PORT}`);
     }
 });

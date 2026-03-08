@@ -1,6 +1,7 @@
 body{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-variant: small-caps;
+    background-color: rgb(229, 229, 229);
 }
 
 
@@ -11,14 +12,71 @@ body{
     right: 350px;
     background-color: rgb(133, 148, 159);
     display: flex;
-    bottom: 0%;
+    bottom: 0;
     top: 400px;
-    gap: 20px;
+    gap: 10px;
     flex-direction: column;
-    flex-wrap: wrap;
     border-top-left-radius: 30px;
     border-top-right-radius: 30px;
 }
+
+#btn-container{
+    position: relative;
+    top: 320px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    padding: 10px;
+    width: fit-content;
+    left: 350px;
+    padding-top: 10px;
+}
+
+#add-btn{
+    border-radius: 10px;
+    font-size: 1.3rem;
+    width: fit-content;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+    background-color: white;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    margin-left: 30px;
+    float: right;
+}
+#add-btn:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 1px 1px 10px;
+}
+#add-btn:not(:hover){
+    transform: scale(1);
+    transition: 0.3s;
+    box-shadow: 0;
+}
+
+#name-input{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px solid black;
+}
+#name-input:focus{
+    transform: scale(1.03);
+    transition: 0.3s;
+    box-shadow: 1px 1px 10px;
+}
+#name-input:not(:focus){
+    transform: scale(1);
+    transition: 0.3s;
+    box-shadow: 0;
+}
+
 
 
 
@@ -26,7 +84,7 @@ body{
 
 .table-card{
     background-color: white;
-    margin: 30px;
+    margin: 25px;
     padding-left: 25px;
     padding-right: 25px;
     padding-bottom: 45px;
